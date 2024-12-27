@@ -5,8 +5,6 @@
 //  project-ios-app.xcconfig
 //  WireDrop
 //
-//  Created by Anton Meier on 2024-12-25.
-//
 
 // Bundle identifier for iOS app.
 PRODUCT_BUNDLE_IDENTIFIER = ...
@@ -22,8 +20,6 @@ DEVELOPMENT_TEAM = ...
 //  project-ios-extension.xcconfig
 //  WireDrop
 //
-//  Created by Anton Meier on 2024-12-25.
-//
 
 // Bundle identifier for iOS extension. Needs to be different from main iOS app.
 PRODUCT_BUNDLE_IDENTIFIER = ...
@@ -35,13 +31,10 @@ DEVELOPMENT_TEAM = ...
 
 # project-macos-app.xcconfig
 
-
 ```
 //
 //  project-macos-app.xcconfig
 //  WireDrop
-//
-//  Created by Anton Meier on 2024-12-25.
 //
 
 // Bundle identifier for macOS app.
